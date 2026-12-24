@@ -1,5 +1,5 @@
 #include <stdio.h>
-float ds(int x, int y);
+float ds(float x, float y);
 
 int main(){
     float a, b;

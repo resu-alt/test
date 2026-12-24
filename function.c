@@ -1,12 +1,11 @@
 #include<stdio.h>
+#include<math.h>
 
 
 
 float ds(int x, int y){
 
     float distance;
-    distance= (x^2 + y^2)^(0.5); 
+    return sqrt(x*x + y*y);
 
-
-    return distance;
-}	
+}
